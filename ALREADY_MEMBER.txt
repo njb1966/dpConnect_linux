@@ -1,0 +1,45 @@
+
+	[LINUX ALREADY DP MEMBER INSTRUCTIONS]
+
+If you're already a member of DoorParty, good news! All you need is:
+
+	/opt/wwiv/doorparty/RRB_DP.sh <username> <door code>
+
+An example for a Mystic BBS would be:
+
+	(D3) Exec DOOR32 program				/opt/wwiv/doorparty/RRB_DP.sh %U LORD
+for direct access to a door, using Legend of the Red Dragon as an example.
+
+Or:
+
+	(D3) Exec DOOR32 program				/opt/wwiv/doorparty/RRB_DP.sh %U
+
+for all-access.
+
+---------------------------
+:: Synchronet Sysops ::
+
+Just drop doorparty.js into your MODS directory, then fire up your BBS config and create
+a new command structure to call each door you want like this:
+
+	Name: Legend of the Red Dragon
+	Internal Code: DP-LORD
+	Command Line: ?doorparty.js LORD
+	Multiple Concurrent Users: Yes
+
+to connect to LORD, for example. To enable access to every door on DoorParty, the command line would be:
+
+	Command Line: ?doorparty.js
+
+And that's it!
+
+---------------------------
+
+If you have any questions, feel free to hit me up on:
+
+the Facebook group (https://www.facebook.com/groups/doorparty/);
+my BBS (telnet://bbs.throwbackbbs.com OR http://www.throwbackbbs.com);
+on irc.synchro.net in channel #doorparty;
+or on the echonets Agoranet or fsxNet.
+
+
